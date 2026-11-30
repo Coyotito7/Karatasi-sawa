@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Karatasi Sawa - Categorized services directory (rendered by app.js from data.json) -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse all government service checklists on Karatasi Sawa, grouped by agency.">
+  <title>All Services | Karatasi Sawa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body data-page="services">
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Karatasi<span>Sawa</span></a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu"
+        aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="navMenu" class="nav-menu" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>All Services</h1>
+        <p class="lead">Pick a service to see its checklist.</p>
+
+        <div class="field">
+          <label for="filterInput">Filter services</label>
+          <input id="filterInput" type="search" placeholder="e.g. passport, NTSA, ID" autocomplete="off">
+        </div>
+
+        <!-- app.js fills this from data.json -->
+        <div id="servicesList" aria-live="polite">
+          <p class="muted">Loading services…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Karatasi Sawa</strong> (Documents in Order)<br>
+        Plain-language checklists for Kenyan government services.
+      </div>
+      <ul class="social" aria-label="Social media">
+        <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://x.com" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
+    <div class="container">
+      <p class="copyright">&copy; <span id="year">2026</span> Karatasi Sawa. A university web development project. Not
+        an official government website.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
