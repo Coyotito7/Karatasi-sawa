@@ -1,0 +1,96 @@
+[
+  {
+    "id": "good-conduct",
+    "title": "Certificate of Good Conduct",
+    "category": "DCI",
+    "summary": "Police clearance certificate used for jobs, visas, immigration and licensing.",
+    "keywords": ["police clearance", "criminal record", "clearance certificate", "dci"],
+    "what_to_carry": [
+      "Original National ID",
+      "2 Printed photocopies of ID",
+      "eCitizen payment receipt (printed or on your phone)",
+      "Fingerprint slip, if you have already been fingerprinted"
+    ],
+    "what_to_pay": "Ksh 1,050 via eCitizen Paybill 222222",
+    "cost": "Ksh 1,050",
+    "where_to_go": "DCI Headquarters, Kiambu Road or any Huduma Centre.",
+    "pro_tips": [
+      "Start the application on eCitizen first, then pay, then go for fingerprints.",
+      "Go early in the morning on a weekday to avoid long queues.",
+      "Keep your payment receipt until you have collected the certificate."
+    ],
+    "official_link": "https://www.ecitizen.go.ke",
+    "last_verified": null
+  },
+  {
+    "id": "logbook-transfer",
+    "title": "Vehicle Logbook Transfer",
+    "category": "NTSA",
+    "summary": "Change the registered owner of a vehicle after a sale.",
+    "keywords": ["car", "ownership", "log book", "vehicle", "motor vehicle", "ntsa", "transfer"],
+    "what_to_carry": [
+      "Original logbook (the current owner's copy)",
+      "Seller's and buyer's National IDs",
+      "Seller's and buyer's KRA PIN certificates",
+      "Signed sale agreement",
+      "Copy of the latest insurance certificate"
+    ],
+    "what_to_pay": "Approx. Ksh 1,000 transfer fee via eCitizen (confirm the current fee before paying)",
+    "cost": "Approx. Ksh 1,000",
+    "where_to_go": "Start on the NTSA portal on eCitizen. Finish at an NTSA office or a Huduma Centre if asked to.",
+    "pro_tips": [
+      "Complete the transfer within 14 days of buying the vehicle to avoid penalties.",
+      "Do a search on the vehicle before paying the seller, so you know there are no loans or disputes on it.",
+      "Both buyer and seller need active eCitizen accounts."
+    ],
+    "official_link": "https://www.ecitizen.go.ke",
+    "last_verified": null
+  },
+  {
+    "id": "lost-id",
+    "title": "Replace a Lost National ID",
+    "category": "Immigration",
+    "summary": "Apply for a duplicate National ID card after losing yours.",
+    "keywords": ["id card", "kitambulisho", "duplicate id", "lost identity card", "replacement"],
+    "what_to_carry": [
+      "Police abstract (OB number) reporting the lost ID",
+      "Copy of your birth certificate",
+      "Parents' ID copies, if you have no copy of the lost ID",
+      "Any other proof of identity, such as a passport copy"
+    ],
+    "what_to_pay": "Approx. Ksh 1,000 for a replacement (confirm the current fee at the registration office)",
+    "cost": "Approx. Ksh 1,000",
+    "where_to_go": "Your nearest Huduma Centre or Civil Registration office (Sub-County Registrar of Persons).",
+    "pro_tips": [
+      "Report the loss to the police first. You need the abstract before anything else.",
+      "Carry your documents in a folder with both originals and copies.",
+      "Ask for an acknowledgement slip. You need it to track the status of your replacement."
+    ],
+    "official_link": "https://www.ecitizen.go.ke",
+    "last_verified": null
+  },
+  {
+    "id": "passport",
+    "title": "Ordinary Passport Application",
+    "category": "Immigration",
+    "summary": "Apply for or renew a Kenyan ordinary passport.",
+    "keywords": ["travel document", "kenyan passport", "renew passport", "new passport", "immigration"],
+    "what_to_carry": [
+      "Original National ID and 1 copy",
+      "Original birth certificate and 1 copy",
+      "Passport-size photos (check the current requirements on eCitizen)",
+      "eCitizen payment receipt",
+      "Parents' IDs, if applying for the first time"
+    ],
+    "what_to_pay": "Approx. Ksh 4,550 (34 pages) to Ksh 7,550 (66 pages) via eCitizen. Confirm the current fees before paying.",
+    "cost": "Approx. Ksh 4,550 - 7,550",
+    "where_to_go": "Apply on eCitizen, then book a biometrics appointment at Nyayo House, a Huduma Centre or a regional immigration office.",
+    "pro_tips": [
+      "Apply early. Processing can take several weeks.",
+      "Print and carry your appointment confirmation.",
+      "Check that the names on your ID and birth certificate match exactly."
+    ],
+    "official_link": "https://www.ecitizen.go.ke",
+    "last_verified": null
+  }
+]

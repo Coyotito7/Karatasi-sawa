@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- Karatasi Sawa: Contact | Karatasi Sawa. Shared header/footer are repeated on every page by design. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Karatasi Sawa</title>
+  <meta name="description" content="Send feedback or report an outdated fee or requirement to the Karatasi Sawa team.">
+  <meta name="theme-color" content="#07301f">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="flag-stripe" aria-hidden="true"></div>
+  <div class="notice-bar">
+    <div class="container">An independent guide to Kenyan government services. This is not an official government website. <a href="/about.html">About this site</a></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/index.html" class="brand" aria-label="Karatasi Sawa home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0b6b3a"/><path d="M10 6h9l5 5v15H10z" fill="#fff"/><path d="M19 6v5h5z" fill="#cfe9da"/><path d="M13 18l3 3 5-6" fill="none" stroke="#0b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand__text"><span class="brand__name">Karatasi Sawa</span><span class="brand__tag">Documents in Order</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+      <nav id="navMenu" class="nav-menu" aria-label="Main">
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <ol class="breadcrumb"><li><a href="/index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+        <h1>Contact and feedback</h1>
+        <p>Found an outdated fee or a missing step? Tell us and we will look into it.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="layout layout--contact">
+          <div>
+            <div id="formResult" role="status" aria-live="polite" hidden></div>
+            <form class="form" id="contactForm" novalidate>
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" maxlength="100" aria-describedby="nameError">
+                <p class="field__error" id="nameError"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="emailError">
+                <p class="field__error" id="emailError"></p>
+              </div>
+              <div class="field">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" maxlength="150" aria-describedby="subjectError">
+                <p class="field__error" id="subjectError"></p>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <p class="field__hint" id="messageHint">Include the service name and what looks wrong.</p>
+                <textarea id="message" name="message" maxlength="2000" aria-describedby="messageHint messageError"></textarea>
+                <p class="field__error" id="messageError"></p>
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="website">Leave this field empty</label>
+                <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn" type="submit" id="submitBtn">Send message</button>
+            </form>
+          </div>
+
+          <aside class="aside-card" aria-labelledby="before-title">
+            <h2 id="before-title">Before you write</h2>
+            <p class="flush">Messages go to the Karatasi Sawa team. We cannot:</p>
+            <ul class="flush">
+              <li>process or track applications</li>
+              <li>answer questions about a specific case</li>
+            </ul>
+            <p class="flush">For those, contact the agency or use the official <a href="https://www.ecitizen.go.ke" target="_blank" rel="noopener">eCitizen portal</a>.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="flag-stripe" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/index.html" class="brand"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0b6b3a"/><path d="M10 6h9l5 5v15H10z" fill="#fff"/><path d="M19 6v5h5z" fill="#cfe9da"/><path d="M13 18l3 3 5-6" fill="none" stroke="#0b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand__text"><span class="brand__name">Karatasi Sawa</span><span class="brand__tag">Documents in Order</span></span></a>
+          <p>Plain-language checklists so you carry the right documents and the right fee the first time.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul class="footer-list">
+            <li><a href="/services.html">All services</a></li>
+            <li><a href="/checklist.html?service=passport">Passport</a></li>
+            <li><a href="/checklist.html?service=lost-id">Lost ID</a></li>
+            <li><a href="/checklist.html?service=logbook-transfer">Logbook transfer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>About</h2>
+          <ul class="footer-list">
+            <li><a href="/about.html">Our mission</a></li>
+            <li><a href="/contact.html">Send feedback</a></li>
+            <li><a href="https://www.ecitizen.go.ke" target="_blank" rel="noopener">eCitizen (official)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul class="footer-list">
+            <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://x.com" target="_blank" rel="noopener">X</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <div class="container">
+        <p>&copy; <span id="year">2026</span> Karatasi Sawa. A university web development project, not affiliated with the Government of Kenya. Fees and requirements change, so confirm with the agency or eCitizen before you pay or travel.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

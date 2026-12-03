@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- Karatasi Sawa: About | Karatasi Sawa. Shared header/footer are repeated on every page by design. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Karatasi Sawa</title>
+  <meta name="description" content="Why Karatasi Sawa exists: fewer wasted trips and less confusion when dealing with government offices.">
+  <meta name="theme-color" content="#07301f">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="flag-stripe" aria-hidden="true"></div>
+  <div class="notice-bar">
+    <div class="container">An independent guide to Kenyan government services. This is not an official government website. <a href="/about.html">About this site</a></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/index.html" class="brand" aria-label="Karatasi Sawa home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0b6b3a"/><path d="M10 6h9l5 5v15H10z" fill="#fff"/><path d="M19 6v5h5z" fill="#cfe9da"/><path d="M13 18l3 3 5-6" fill="none" stroke="#0b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand__text"><span class="brand__name">Karatasi Sawa</span><span class="brand__tag">Documents in Order</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+      <nav id="navMenu" class="nav-menu" aria-label="Main">
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <ol class="breadcrumb"><li><a href="/index.html">Home</a></li><li aria-current="page">About</li></ol>
+        <h1>About Karatasi Sawa</h1>
+        <p><strong>Karatasi Sawa</strong> means &ldquo;documents in order&rdquo;. Nobody should queue for hours and be sent home for a missing photocopy.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container narrow">
+        <h2>Our mission</h2>
+        <p>We turn confusing government processes into short checklists that work on any phone, including on slow connections. Every checklist answers three questions: what do I carry, what do I pay, and where do I go.</p>
+
+        <h2>What you will find here</h2>
+        <ul>
+          <li>Plain-language checklists for common services such as IDs, passports, police clearance and vehicle transfers.</li>
+          <li>A link to the official portal for each service.</li>
+          <li>Tips from the process itself, such as which step to do first.</li>
+        </ul>
+
+        <h2>What this site is not</h2>
+        <div class="callout">
+          <p>Karatasi Sawa is an independent university project. It is not run by, or affiliated with, the Government of Kenya, and it cannot process applications or check the status of one. Fees and requirements change. Where a checklist shows no &ldquo;last checked&rdquo; date, treat the fees as approximate and confirm with the agency or eCitizen.</p>
+        </div>
+
+        <h2>Spotted a mistake?</h2>
+        <p>Tell us which service looks wrong and, if you can, where you saw the correct details.</p>
+        <p><a class="btn" href="/contact.html">Send feedback <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="flag-stripe" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/index.html" class="brand"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0b6b3a"/><path d="M10 6h9l5 5v15H10z" fill="#fff"/><path d="M19 6v5h5z" fill="#cfe9da"/><path d="M13 18l3 3 5-6" fill="none" stroke="#0b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand__text"><span class="brand__name">Karatasi Sawa</span><span class="brand__tag">Documents in Order</span></span></a>
+          <p>Plain-language checklists so you carry the right documents and the right fee the first time.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul class="footer-list">
+            <li><a href="/services.html">All services</a></li>
+            <li><a href="/checklist.html?service=passport">Passport</a></li>
+            <li><a href="/checklist.html?service=lost-id">Lost ID</a></li>
+            <li><a href="/checklist.html?service=logbook-transfer">Logbook transfer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>About</h2>
+          <ul class="footer-list">
+            <li><a href="/about.html">Our mission</a></li>
+            <li><a href="/contact.html">Send feedback</a></li>
+            <li><a href="https://www.ecitizen.go.ke" target="_blank" rel="noopener">eCitizen (official)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul class="footer-list">
+            <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://x.com" target="_blank" rel="noopener">X</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <div class="container">
+        <p>&copy; <span id="year">2026</span> Karatasi Sawa. A university web development project, not affiliated with the Government of Kenya. Fees and requirements change, so confirm with the agency or eCitizen before you pay or travel.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
